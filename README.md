@@ -1,0 +1,5 @@
+UTS LAB PEMOGRAMAN BERORIENTASI OBJEK 
+
+Nama : Gregorian Goclio Sinaga 
+KOM  : C 
+NIM  : 241401087 
